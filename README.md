@@ -59,8 +59,6 @@ Area	Current Focus
 🔧 Developer Tools	Improving my Git, GitHub, and Linux skills
 🚀 Projects
 
-I'm currently in the early stages of my development journey and working toward building my first projects.
-
 My goal is to turn what I learn into practical applications that solve real problems.
 
 Coming soon:
@@ -69,6 +67,7 @@ Coming soon:
 🌐 Web development projects
 🤖 Beginner-friendly AI/ML experiments
 💻 Problem-solving and programming practice
+📊 Data-based projects using python and libraries
 
 Stay tuned as I build, experiment, and grow! 🌱
 
