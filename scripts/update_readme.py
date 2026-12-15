@@ -1,95 +1,56 @@
-
+#!/usr/bin/env python3
+"""Refresh the README project table using the GitHub REST API."""
 import json
+import os
 import urllib.request
-from pathlib import Path
 
-USERNAME = "MOHDYASIR-315"
-README = Path("README.md")
+owner = os.environ["GITHUB_REPOSITORY"].split("/")[0]
+token = os.environ["GITHUB_TOKEN"]
+profile_repo = os.environ["GITHUB_REPOSITORY"].split("/")[1]
+readme_path = "README.md"
 
-START = "<!-- PROJECTS:START -->"
-END = "<!-- PROJECTS:END -->"
+request = urllib.request.Request(
+    f"https://api.github.com/users/{owner}/repos?per_page=100&sort=updated&type=owner",
+    headers={
+        "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
+        "X-GitHub-Api-Version": "2022-11-28",
+    },
+)
+with urllib.request.urlopen(request) as response:
+    repos = json.load(response)
 
+def clean(value):
+    return (value or "Project under development.").replace("|", r"\|").replace("\n", " ").strip()
 
-def fetch_repositories():
-    url = (
-        f"https://api.github.com/users/{USERNAME}"
-        "/repos?sort=updated&per_page=100&type=owner"
-    )
+rows = []
+for repo in repos:
+    if repo.get("fork") or repo["name"].lower() == profile_repo.lower():
+        continue
+    name = repo["name"]
+    url = repo["html_url"]
+    language = clean(repo.get("language") or "Other")
+    description = clean(repo.get("description"))
+    rows.append(f"| [{name}]({url}) | {language} | {description} |")
+    if len(rows) == 8:
+        break
 
-    request = urllib.request.Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": USERNAME
-        }
-    )
+if not rows:
+    rows = ["| No public projects found yet | — | New projects will appear here automatically. |"]
 
-    with urllib.request.urlopen(request) as response:
-        return json.loads(response.read())
+with open(readme_path, encoding="utf-8") as file:
+    content = file.read()
 
+start_marker = "<!-- PROJECTS:START -->"
+end_marker = "<!-- PROJECTS:END -->"
+if start_marker not in content or end_marker not in content:
+    raise SystemExit("README project markers are missing; refusing to overwrite content.")
 
-def generate_projects(repositories):
-    repositories = [
-        repo for repo in repositories
-        if not repo["fork"] and not repo["archived"]
-    ]
+start = content.index(start_marker) + len(start_marker)
+end = content.index(end_marker)
+table = "\n| PROJECT | STACK | WHAT IT DOES |\n|:--|:--:|:--|\n" + "\n".join(rows) + "\n"
+updated = content[:start] + table + content[end:]
 
-    repositories.sort(
-        key=lambda repo: repo["updated_at"],
-        reverse=True
-    )
-
-    output = [
-        "### ⚡ Automatically Updated Projects",
-        "",
-        "| Project | Language | Description |",
-        "|---|---|---|"
-    ]
-
-    for repo in repositories[:6]:
-        name = repo["name"]
-        language = repo["language"] or "Exploring"
-        description = (
-            repo["description"] or "Project under development."
-        ).replace("|", "\\|").replace("\n", " ")
-
-        output.append(
-            f"| [{name}]({repo['html_url']}) "
-            f"| {language} | {description} |"
-        )
-
-    if not repositories:
-        output.append(
-            "| Coming soon | Python | "
-            "Building practical projects. |"
-        )
-
-    return "\n".join(output)
-
-
-def update_readme(projects):
-    content = README.read_text(encoding="utf-8")
-
-    if START not in content or END not in content:
-        raise ValueError("Project markers missing from README!")
-
-    before, remaining = content.split(START, 1)
-    _, after = remaining.split(END, 1)
-
-    updated = (
-        before
-        + START + "\n"
-        + projects + "\n"
-        + END
-        + after
-    )
-
-    README.write_text(updated, encoding="utf-8")
-
-
-if __name__ == "__main__":
-    repositories = fetch_repositories()
-    projects = generate_projects(repositories)
-    update_readme(projects)
-
-    print("🔥 Dynamic README updated successfully!")
+if updated != content:
+    with open(readme_path, "w", encoding="utf-8") as file:
+        file.write(updated)
