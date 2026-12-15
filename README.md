@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/yasir-cyberpunk-banner.webp" width="100%" alt="Red and black cyberpunk developer artwork"/>
-
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=34&duration=2600&pause=900&color=FF3038&center=true&vCenter=true&width=800&lines=MOHD+YASIR;PYTHON+DEVELOPER;CSE+STUDENT;BUILD.+LEARN.+INNOVATE." alt="Dynamic name and developer title"/>
 
-`mohdyasir@github:~$ whoami`
+`mohdyasir@github:~$ whoam i`
 
 **PYTHON DEVELOPER** &nbsp; | &nbsp; **CSE STUDENT**
 
@@ -20,7 +18,7 @@
 
 ---
 
-## <span style="color:#ff3038">`01 // ABOUT_ME`</span>
+## <span style="color:#ff3038">`ABOUT`</span>
 
 ```bash
 mohdyasir@github:~$ cat profile.txt
@@ -35,7 +33,7 @@ I'm a Computer Science and Engineering student focused on practical software dev
 - 🚀 Planning to learn FastAPI and modern Python tools
 - 🧠 Strengthening programming and problem-solving fundamentals
 
-## <span style="color:#ff3038">`02 // TECH_STACK`</span>
+## <span style="color:#ff3038">`TECH_STACK`</span>
 
 <div align="center">
 
@@ -45,7 +43,7 @@ I'm a Computer Science and Engineering student focused on practical software dev
 
 </div>
 
-## <span style="color:#ff3038">`03 // LIVE_PROJECT_ARCHIVE`</span>
+## <span style="color:#ff3038">`MINI PROJECTS`</span>
 
 > Public repositories are synchronized automatically by GitHub Actions.
 
@@ -57,23 +55,23 @@ I'm a Computer Science and Engineering student focused on practical software dev
 | [mini-expense-tracker](https://github.com/MOHDYASIR-315/mini-expense-tracker) | Python | A Python CLI expense tracker for recording expenses, calculating total spending, and generating category-wise summaries. |
 <!-- PROJECTS:END -->
 
-## <span style="color:#ff3038">`04 // LEARNING_PROTOCOL`</span>
+## <span style="color:#ff3038">`LEARNINGS`</span>
 
 ```text
 [ ACTIVE ]
 ├── Python fundamentals and project development
-├── HTML5 / CSS3
-├── Flask and backend fundamentals
-├── Git / GitHub / Linux
-└── Software development and data analysis fundamentals
+└── Git / GitHub / Linux
 
 [ NEXT ]
-├── FastAPI
+├── FastAPI, Django
+├── Flask and backend fundamentals
+├── HTML5 / CSS3 / Vue
+├── Software development and data analysis fundamentals
 ├── Testing and debugging
 └── Larger documented projects
 ```
 
-## <span style="color:#ff3038">`05 // GITHUB_ANALYTICS`</span>
+## <span style="color:#ff3038">`GITHUB ANALYTICS`</span>
 
 <div align="center">
 
@@ -86,7 +84,7 @@ I'm a Computer Science and Engineering student focused on practical software dev
 
 </div>
 
-## <span style="color:#ff3038">`06 // CONTRIBUTION_GRAPH`</span>
+## <span style="color:#ff3038">`CONTRIBUTION GRAPH`</span>
 
 <div align="center">
 
@@ -96,7 +94,7 @@ I'm a Computer Science and Engineering student focused on practical software dev
 
 </div>
 
-## <span style="color:#ff3038">`07 // CONNECT_WITH_ME`</span>
+## <span style="color:#ff3038">`TO CONNECT`</span>
 
 Interested in connecting with fellow developers, students, and people building interesting software.
 
