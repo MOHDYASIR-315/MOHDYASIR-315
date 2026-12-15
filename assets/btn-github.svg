@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="68" viewBox="0 0 310 68" role="img" aria-label="GITHUB">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <rect width="310" height="68" fill="#08070b" rx="4"/>
+  <path d="M 16,4 L 294,4 L 306,16 L 306,52 L 294,64 L 16,64 L 4,52 L 4,16 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.5"/>
+  
+    <path d="M 4,28 L 4,16 L 16,4 L 28,4"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 282,4 L 294,4 L 306,16 L 306,28"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 4,40 L 4,52 L 16,64 L 28,64"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 282,64 L 294,64 L 306,52 L 306,40"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+  
+        <circle cx="46" cy="34" r="18" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-width="1.8"/>
+        <path d="M46 21c-7.2 0-13 5.8-13 13 0 5.7 3.7 10.6 8.9 12.3.6.1.9-.3.9-.6v-2.2c-3.6.8-4.4-1.7-4.4-1.7-.6-1.5-1.4-1.9-1.4-1.9-1.2-.8.1-.8.1-.8 1.3.1 2 1.3 2 1.3 1.1 2 3 1.4 3.7 1.1.1-.8.4-1.4.8-1.7-2.9-.3-5.9-1.4-5.9-6.4 0-1.4.5-2.6 1.3-3.5-.1-.3-.6-1.7.1-3.4 0 0 1.1-.4 3.6 1.3 1-.3 2.1-.4 3.2-.4s2.2.1 3.2.4c2.5-1.7 3.6-1.3 3.6-1.3.7 1.7.2 3.1.1 3.4.8.9 1.3 2.1 1.3 3.5 0 5-3 6.1-5.9 6.4.5.4.9 1.2.9 2.4v3.5c0 .3.2.7.9.6 5.2-1.7 8.9-6.6 8.9-12.3 0-7.2-5.8-13-13-13z" fill="#ffffff"/>
+        
+  <text x="84" y="30" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" fill="#f3f4f6" letter-spacing="1.5">GITHUB</text>
+  <text x="84" y="51" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#f3f4f6">Follow →</text>
+</svg>

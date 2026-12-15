@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40" role="img" aria-label="Contribution Graph">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <style>
+    .hdr { font-family: 'Orbitron', 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 1.5px; }
+    .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+  </style>
+  <rect width="1000" height="40" fill="#08070b"/>
+  <text x="16" y="28" class="hdr" font-size="20" fill="#ff2a3c" filter="url(#redGlow)">&gt; Contribution Graph</text>
+  <line x1="290" y1="22" x2="825" y2="22" stroke="#4a0f18" stroke-width="1.5"/>
+  <text x="984" y="26" text-anchor="end" class="mono" font-size="11.5" fill="#a3a0ad">LIVE SNAKE FEED</text>
+</svg>

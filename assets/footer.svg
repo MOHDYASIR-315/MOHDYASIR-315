@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="Connect With Me and System Status">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .hdr { font-family: 'Orbitron', 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 2px; }
+  </style>
+  <rect width="1000" height="160" fill="#08070b"/>
+
+  <!-- Connect Intro Strip -->
+  <path d="M 24,8 L 976,8 L 988,20 L 988,52 L 976,64 L 24,64 L 12,52 L 12,20 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.4"/>
+  
+    <path d="M 12,32 L 12,20 L 24,8 L 36,8"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 964,8 L 976,8 L 988,20 L 988,32"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 12,40 L 12,52 L 24,64 L 36,64"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 964,64 L 976,64 L 988,52 L 988,40"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+  <text x="34" y="32" class="hdr" font-size="15" fill="#ff2a3c">&gt; CONNECT WITH ME</text>
+  <text x="34" y="52" class="mono" font-size="12.5" fill="#a3a0ad">Interested in connecting with fellow developers, students, and people building interesting software.</text>
+
+  <!-- System Status Footer -->
+  <path d="M 26,78 L 974,78 L 988,92 L 988,136 L 974,150 L 26,150 L 12,136 L 12,92 Z" fill="#0d080c" stroke="#8f1422" stroke-width="1.5"/>
+  <line x1="26" y1="78" x2="974" y2="78" stroke="#ff2a3c" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- Left Hazard Stripes -->
+  <g fill="#ff2a3c" opacity="0.85">
+    <polygon points="155,96 164,96 172,110 163,110"/>
+    <polygon points="170,96 179,96 187,110 178,110"/>
+    <polygon points="185,96 194,96 202,110 193,110"/>
+    <polygon points="200,96 209,96 217,110 208,110"/>
+  </g>
+  <!-- Right Hazard Stripes -->
+  <g fill="#ff2a3c" opacity="0.85">
+    <polygon points="790,96 799,96 791,110 782,110"/>
+    <polygon points="805,96 814,96 806,110 797,110"/>
+    <polygon points="820,96 829,96 821,110 812,110"/>
+    <polygon points="835,96 844,96 836,110 827,110"/>
+  </g>
+
+  <text x="500" y="109" text-anchor="middle" class="hdr" font-size="17">
+    <tspan fill="#f3f4f6">SYSTEM STATUS: </tspan><tspan fill="#ff2a3c" filter="url(#redGlow)">ALWAYS LEARNING.</tspan>
+  </text>
+  <text x="500" y="135" text-anchor="middle" class="mono" font-size="13" fill="#f3f4f6">
+    <tspan fill="#f59e0b">★</tspan>  Thanks for visiting my profile!  <tspan fill="#f59e0b">★</tspan>
+  </text>
+  <text x="968" y="140" text-anchor="end" class="mono" font-size="10.5" fill="#a3a0ad">SYNCED: 2026-12-15 UTC</text>
+</svg>

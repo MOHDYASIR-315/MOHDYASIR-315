@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="335" viewBox="0 0 1000 335" role="img" aria-label="Live Project Archive and Learning Protocol">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .hdr { font-family: 'Orbitron', 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 1.5px; }
+  </style>
+  <rect width="1000" height="335" fill="#08070b"/>
+
+  <!-- Left Header -->
+  <text x="16" y="28" class="hdr" font-size="19" fill="#ff2a3c" filter="url(#redGlow)">&gt; LIVE_PROJECT_ARCHIVE</text>
+  <line x1="315" y1="22" x2="586" y2="22" stroke="#4a0f18" stroke-width="1.4"/>
+
+  <!-- Left Panel -->
+  <path d="M 26,42 L 574,42 L 588,56 L 588,309 L 574,323 L 26,323 L 12,309 L 12,56 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.5"/>
+  
+    <path d="M 12,72 L 12,56 L 26,42 L 42,42"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 558,42 L 574,42 L 588,56 L 588,72"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 12,293 L 12,309 L 26,323 L 42,323"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 558,323 L 574,323 L 588,309 L 588,293"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+
+  <text x="30" y="72" class="mono" font-size="16" font-weight="700" fill="#f3f4f6">Latest GitHub Projects</text>
+  <text x="30" y="94" class="mono" font-size="12" fill="#a3a0ad">Public repositories synchronized automatically by GitHub Actions.</text>
+
+  <!-- Table Header -->
+  <rect x="24" y="106" width="552" height="24" fill="#1b0d14" stroke="#8f1422" stroke-width="1"/>
+  <text x="36" y="122" class="mono" font-size="12" font-weight="700" fill="#ff4d5a">PROJECT</text>
+  <text x="214" y="122" class="mono" font-size="12" font-weight="700" fill="#ff4d5a">LANGUAGE</text>
+  <text x="290" y="122" class="mono" font-size="12" font-weight="700" fill="#ff4d5a">DESCRIPTION</text>
+
+  <rect x="24" y="130" width="552" height="46" fill="#130c14" stroke="#4a0f18" stroke-width="0.8"/><circle cx="38" cy="147" r="4" fill="#ff2a3c"/><text x="50" y="151" class="mono" font-size="12.5" font-weight="700" fill="#f3f4f6">Cli_Weather_App</text><text x="214" y="151" class="mono" font-size="12.5" font-weight="600" fill="#38bdf8">Python</text><text x="290" y="148" class="mono" font-size="11.5" fill="#a3a0ad">A command-line weather application</text><text x="290" y="164" class="mono" font-size="11.5" fill="#a3a0ad">built with Python that fetches curr...</text><rect x="24" y="176" width="552" height="46" fill="#0c0a10" stroke="#4a0f18" stroke-width="0.8"/><circle cx="38" cy="193" r="4" fill="#ff2a3c"/><text x="50" y="197" class="mono" font-size="12.5" font-weight="700" fill="#f3f4f6">Number-Guessing-Game</text><text x="214" y="197" class="mono" font-size="12.5" font-weight="600" fill="#38bdf8">Python</text><text x="290" y="194" class="mono" font-size="11.5" fill="#a3a0ad">I build a mini project on my weekend</text><text x="290" y="210" class="mono" font-size="11.5" fill="#a3a0ad">just for fun and testing my concept...</text><rect x="24" y="222" width="552" height="46" fill="#130c14" stroke="#4a0f18" stroke-width="0.8"/><circle cx="38" cy="239" r="4" fill="#ff2a3c"/><text x="50" y="243" class="mono" font-size="12.5" font-weight="700" fill="#f3f4f6">mini-expense-tracker</text><text x="214" y="243" class="mono" font-size="12.5" font-weight="600" fill="#38bdf8">Python</text><text x="290" y="240" class="mono" font-size="11.5" fill="#a3a0ad">A Python CLI expense tracker for</text><text x="290" y="256" class="mono" font-size="11.5" fill="#a3a0ad">recording expenses, calculating tot...</text>
+
+  <!-- Right Header -->
+  <text x="606" y="28" class="hdr" font-size="18" fill="#ff2a3c" filter="url(#redGlow)">&gt; 05 // LEARNING_PROTOCOL</text>
+
+  <!-- Right Panel -->
+  <path d="M 616,42 L 974,42 L 988,56 L 988,309 L 974,323 L 616,323 L 602,309 L 602,56 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.5"/>
+  
+    <path d="M 602,72 L 602,56 L 616,42 L 632,42"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 958,42 L 974,42 L 988,56 L 988,72"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 602,293 L 602,309 L 616,323 L 632,323"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 958,323 L 974,323 L 988,309 L 988,293"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+
+  <text x="622" y="62" class="mono" font-size="11" font-weight="700" fill="#ff4d5a" letter-spacing="1">[ ACTIVE &amp; NEXT ROADMAP ]</text>
+  
+            <rect x="622" y="72" width="15" height="15" rx="2" fill="#ff2a3c" fill-opacity="0.2" stroke="#ff2a3c" stroke-width="1.5"/>
+            <polyline points="625,80 628,83 634,75" fill="none" stroke="#ff4d5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="84" class="mono" font-size="11.2" fill="#f3f4f6">Python fundamentals and project development</text>
+            <rect x="622" y="105" width="15" height="15" rx="2" fill="#ff2a3c" fill-opacity="0.2" stroke="#ff2a3c" stroke-width="1.5"/>
+            <polyline points="625,113 628,116 634,108" fill="none" stroke="#ff4d5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="117" class="mono" font-size="11.2" fill="#f3f4f6">Git / GitHub / Linux</text>
+            <rect x="622" y="138" width="15" height="15" rx="2" fill="none" stroke="#8f1422" stroke-width="1.4"/>
+            <polyline points="627,142 631,145.5 627,149" fill="none" stroke="#ff4d5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="150" class="mono" font-size="11.2" fill="#a3a0ad">FastAPI &amp; Django</text>
+            <rect x="622" y="171" width="15" height="15" rx="2" fill="none" stroke="#8f1422" stroke-width="1.4"/>
+            <polyline points="627,175 631,178.5 627,182" fill="none" stroke="#ff4d5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="183" class="mono" font-size="11.2" fill="#a3a0ad">Flask and backend fundamentals</text>
+            <rect x="622" y="204" width="15" height="15" rx="2" fill="none" stroke="#8f1422" stroke-width="1.4"/>
+            <polyline points="627,208 631,211.5 627,215" fill="none" stroke="#ff4d5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="216" class="mono" font-size="11.2" fill="#a3a0ad">HTML5 / CSS3 / Vue</text>
+            <rect x="622" y="237" width="15" height="15" rx="2" fill="none" stroke="#8f1422" stroke-width="1.4"/>
+            <polyline points="627,241 631,244.5 627,248" fill="none" stroke="#ff4d5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="249" class="mono" font-size="11.2" fill="#a3a0ad">Software dev &amp; data analysis fundamentals</text>
+            <rect x="622" y="270" width="15" height="15" rx="2" fill="none" stroke="#8f1422" stroke-width="1.4"/>
+            <polyline points="627,274 631,277.5 627,281" fill="none" stroke="#ff4d5a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="646" y="282" class="mono" font-size="11.2" fill="#a3a0ad">Testing, debugging &amp; larger documented projects</text>
+</svg>

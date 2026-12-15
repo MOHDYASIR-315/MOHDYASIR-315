@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="About Me">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .hdr { font-family: 'Orbitron', 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 1.5px; }
+  </style>
+  <rect width="1000" height="270" fill="#08070b"/>
+
+  <!-- Section Heading -->
+  <text x="16" y="28" class="hdr" font-size="21" fill="#ff2a3c" filter="url(#redGlow)">&gt; About Me</text>
+  <line x1="175" y1="22" x2="986" y2="22" stroke="#4a0f18" stroke-width="1.5"/>
+
+  <!-- Main Chamfered Panel -->
+  <path d="M 26,42 L 974,42 L 988,56 L 988,246 L 974,260 L 26,260 L 12,246 L 12,56 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.5"/>
+  <path d="M 26,42 L 974,42 L 988,56 L 988,246 L 974,260 L 26,260 L 12,246 L 12,56 Z" fill="url(#scanlines)"/>
+  
+    <path d="M 12,74 L 12,56 L 26,42 L 44,42"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 956,42 L 974,42 L 988,56 L 988,74"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 12,228 L 12,246 L 26,260 L 44,260"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 956,260 L 974,260 L 988,246 L 988,228"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+
+  <!-- Left Column: Real README Bio -->
+  <text x="34" y="88" class="mono" font-size="14" fill="#f3f4f6">I&#x27;m a Computer Science and Engineering student</text>
+<text x="34" y="113" class="mono" font-size="14" fill="#f3f4f6">focused on practical software development. My</text>
+<text x="34" y="138" class="mono" font-size="14" fill="#f3f4f6">current focus is Python programming, backend</text>
+<text x="34" y="163" class="mono" font-size="14" fill="#f3f4f6">technologies, and problem solving. I learn by</text>
+<text x="34" y="188" class="mono" font-size="14" fill="#f3f4f6">building projects, debugging, and improving with</text>
+<text x="34" y="213" class="mono" font-size="14" fill="#f3f4f6">every iteration.</text>
+  <text x="34" y="236" class="mono" font-size="12" fill="#ff4d5a" opacity="0.85">mohdyasir@github:~$ cat profile.txt</text>
+
+  <!-- Vertical Divider -->
+  <line x1="496" y1="62" x2="496" y2="240" stroke="#4a0f18" stroke-width="1.5"/>
+
+  <!-- Right Column: Real README Highlights -->
+  
+            
+        <polygon points="524,69 534,74 524,79 514,74" fill="#ff2a3c"/>
+        <path d="M518,76 L518,81 Q524,85 530,81 L530,76" fill="none" stroke="#ff4d5a" stroke-width="1.6"/>
+        
+            <text x="544" y="78" class="mono" font-size="12" fill="#f3f4f6">B.Tech in Computer Science &amp; Engineering</text>
+            
+            
+        <rect x="516" y="97" width="11" height="7" rx="3" fill="#3b82f6"/>
+        <rect x="521" y="103" width="11" height="7" rx="3" fill="#facc15"/>
+        
+            <text x="544" y="107" class="mono" font-size="12" fill="#f3f4f6">Focusing on Python development</text>
+            
+            
+        <text x="524" y="137" text-anchor="middle" font-family="monospace" font-size="13" font-weight="800" fill="#ff2a3c">&lt;/&gt;</text>
+        
+            <text x="544" y="136" class="mono" font-size="12" fill="#f3f4f6">Building with HTML5 and CSS3</text>
+            
+            
+        <path d="M521,154 L527,154 M522,154 L522,160 L517,168 L531,168 L526,160 L526,154" fill="none" stroke="#ff4d5a" stroke-width="1.8" stroke-linejoin="round"/>
+        
+            <text x="544" y="165" class="mono" font-size="12" fill="#f3f4f6">Exploring backend development with Flask</text>
+            
+            
+        <path d="M524,182 C529,187 529,193 524,197 C519,193 519,187 524,182 Z" fill="#ff2a3c"/>
+        <circle cx="524" cy="189" r="2" fill="#f3f4f6"/>
+        
+            <text x="544" y="194" class="mono" font-size="12" fill="#f3f4f6">Planning to learn FastAPI and modern Python tools</text>
+            
+            
+    <circle cx="524" cy="219" r="6.5" fill="none" stroke="#ff2a3c" stroke-width="1.8"/>
+    <circle cx="524" cy="219" r="2.2" fill="#ff4d5a"/>
+    
+            <text x="544" y="223" class="mono" font-size="12" fill="#f3f4f6">Strengthening programming and problem-solving fundamentals</text>
+            
+</svg>

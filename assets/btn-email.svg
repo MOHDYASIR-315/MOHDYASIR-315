@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="68" viewBox="0 0 310 68" role="img" aria-label="EMAIL">
+  
+    <defs>
+      <filter id="redGlow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2.5" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+        <rect width="4" height="1" fill="#ff2a3c" fill-opacity="0.035"/>
+      </pattern>
+      <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#120c14"/>
+        <stop offset="50%" stop-color="#0a090e"/>
+        <stop offset="100%" stop-color="#14090e"/>
+      </linearGradient>
+    </defs>
+    
+  <rect width="310" height="68" fill="#08070b" rx="4"/>
+  <path d="M 16,4 L 294,4 L 306,16 L 306,52 L 294,64 L 16,64 L 4,52 L 4,16 Z" fill="url(#panelGrad)" stroke="#8f1422" stroke-width="1.5"/>
+  
+    <path d="M 4,28 L 4,16 L 16,4 L 28,4"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 282,4 L 294,4 L 306,16 L 306,28"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 4,40 L 4,52 L 16,64 L 28,64"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M 282,64 L 294,64 L 306,52 L 306,40"
+          fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="square"/>
+    
+  
+        <rect x="26" y="18" width="40" height="30" rx="4" fill="#ff2a3c" fill-opacity="0.18" stroke="#ff2a3c" stroke-width="2"/>
+        <polyline points="28,20 46,35 64,20" fill="none" stroke="#ff2a3c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        
+  <text x="84" y="30" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="700" fill="#f3f4f6" letter-spacing="1.5">EMAIL</text>
+  <text x="84" y="51" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#ff4d5a">Contact →</text>
+</svg>
