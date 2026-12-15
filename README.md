@@ -52,9 +52,9 @@ I'm a Computer Science and Engineering student focused on practical software dev
 <!-- PROJECTS:START -->
 | PROJECT | LANGUAGE | DESCRIPTION |
 |:--|:--:|:--|
-| [Cli_Weather_App](https://github.com/MOHDYASIR-315/Cli_Weather_App) | Python | CLI weather app using the Open-Meteo API. |
-| [Number-Guessing-Game](https://github.com/MOHDYASIR-315/Number-Guessing-Game) | Python | A small number guessing game. |
-| [mini-expense-tracker](https://github.com/MOHDYASIR-315/mini-expense-tracker) | Python | A Python CLI expense tracker. |
+| [Cli_Weather_App](https://github.com/MOHDYASIR-315/Cli_Weather_App) | Python | A command-line weather application built with Python that fetches current weather information for a city using the Open-Meteo API. |
+| [Number-Guessing-Game](https://github.com/MOHDYASIR-315/Number-Guessing-Game) | Python | I build a mini project on my weekend just for fun and testing my concept clarity.. "A number guessing game". |
+| [mini-expense-tracker](https://github.com/MOHDYASIR-315/mini-expense-tracker) | Python | A Python CLI expense tracker for recording expenses, calculating total spending, and generating category-wise summaries. |
 <!-- PROJECTS:END -->
 
 ## <span style="color:#ff3038">`04 // LEARNING_PROTOCOL`</span>
