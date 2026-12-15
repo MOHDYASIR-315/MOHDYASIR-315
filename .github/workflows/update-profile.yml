@@ -1,45 +1,34 @@
-
-name: Dynamic GitHub Profile Update
+name: Update README Projects
 
 on:
-  schedule:
-    - cron: "0 0 * * *"
-
   workflow_dispatch:
-
-  push:
-    branches:
-      - main
-    paths:
-      - "scripts/update_readme.py"
+  schedule:
+    - cron: "17 6 * * *" # Daily at 06:17 UTC
 
 permissions:
   contents: write
 
 jobs:
-  update-profile:
+  update-projects:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
+      - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
+      - name: Update public project table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/update_projects.py
 
-      - name: Generate README
-        run: python scripts/update_readme.py
-
-      - name: Commit changes
+      - name: Commit changes when needed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add README.md
-
-          git diff --cached --quiet || (
-            git commit -m "chore: update dynamic profile"
+          if [[ -n "$(git status --porcelain README.md)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: refresh README project archive"
             git push
-          )
+          else
+            echo "README project list is already up to date."
+          fi
