@@ -22,8 +22,6 @@
 
 <div align="center">
 
-### `01 // SYSTEM_IDENTITY`
-
 # Hey, I'm Mohd Yasir 👋
 
 **B.Tech CSE Student | Python-Focused Software Development**
@@ -51,7 +49,7 @@ My current focus is Python programming and software development, with an emphasi
 
 <div align="center">
 
-### `02 // TECHNOLOGY_MATRIX`
+## TECH-STACK
 
 </div>
 
@@ -75,7 +73,7 @@ My current focus is Python programming and software development, with an emphasi
 
 <div align="center">
 
-### `03 // ACTIVE_OPERATIONS`
+# ACTIVITIES
 
 </div>
 
@@ -92,7 +90,7 @@ My current focus is Python programming and software development, with an emphasi
 
 <div align="center">
 
-### `04 // LIVE_PROJECT_ARCHIVE`
+## LIVE_PROJECT_ARCHIVE`
 
 **🚀 Latest GitHub Projects**
 
@@ -102,7 +100,6 @@ Automatically synchronized with my public repositories.
 
 <!-- PROJECTS:START -->
 
-Projects will appear here automatically after the first workflow run.
 
 <!-- PROJECTS:END -->
 
@@ -126,8 +123,6 @@ Projects will appear here automatically after the first workflow run.
 
 <div align="center">
 
-### `06 // GITHUB_INTELLIGENCE`
-
 **📊 GitHub Analytics**
 
 <a href="https://github.com/MOHDYASIR-315">
@@ -145,8 +140,6 @@ Projects will appear here automatically after the first workflow run.
 
 <div align="center">
 
-### `07 // CONTRIBUTION_ACTIVITY`
-
 **🐍 Contribution Graph**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOHDYASIR-315&bg_color=0D1117&color=93C5FD&line=3B82F6&point=F87171&area=true&hide_border=true" width="100%"/>
@@ -157,9 +150,7 @@ Projects will appear here automatically after the first workflow run.
 
 ---
 
-<div align="center">
 
-### `08 // ESTABLISH_CONNECTION`
 
 **🤝 Connect With Me**
 
