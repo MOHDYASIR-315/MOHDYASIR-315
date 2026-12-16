@@ -46,10 +46,10 @@
       <path d="M22 8c-7.7 0-14 6.3-14 14 0 6.2 4 11.4 9.6 13.3.7.1 1-.3 1-.7v-2.4c-3.9.8-4.7-1.9-4.7-1.9-.6-1.6-1.6-2-1.6-2-1.3-.9.1-.9.1-.9 1.4.1 2.1 1.4 2.1 1.4 1.2 2.1 3.3 1.5 4.1 1.2.1-.9.5-1.5.9-1.9-3.1-.4-6.4-1.6-6.4-6.9 0-1.5.5-2.8 1.4-3.7-.1-.4-.6-1.8.1-3.7 0 0 1.2-.4 3.9 1.4 1.1-.3 2.3-.5 3.5-.5s2.4.2 3.5.5c2.7-1.8 3.9-1.4 3.9-1.4.7 1.9.3 3.3.1 3.7.9 1 1.4 2.2 1.4 3.7 0 5.3-3.3 6.5-6.4 6.9.5.4 1 1.3 1 2.6v3.8c0 .4.3.8 1 .7C32 33.4 36 28.2 36 22c0-7.7-6.3-14-14-14z" fill="#f3f4f6"/>
     </g>
     <text x="120" y="92" class="mono" font-size="13" fill="#a3a0ad">Total Commits</text>
-    <text x="326" y="92" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f3f4f6">43</text>
+    <text x="326" y="92" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f3f4f6">44</text>
 
     <text x="120" y="122" class="mono" font-size="13" fill="#a3a0ad">Total Repositories</text>
-    <text x="326" y="122" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f3f4f6">4</text>
+    <text x="326" y="122" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f3f4f6">5</text>
 
     <text x="120" y="152" class="mono" font-size="13" fill="#a3a0ad">Followers</text>
     <text x="326" y="152" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f3f4f6">1</text>
